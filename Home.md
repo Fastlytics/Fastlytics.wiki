@@ -35,7 +35,7 @@ Fastlytics is a lightning-fast platform for Formula 1 fans to explore historical
 
 Fastlytics uses a modern web architecture with:
 
-- **Frontend**: React-based single page application with Tailwind CSS and shadcn/ui
+- **Frontend**: React-based application with Tailwind CSS and shadcn/ui
 - **Backend**: FastAPI Python backend that processes Formula 1 data using FastF1 API
 - **Authentication**: Supabase for user authentication and data storage
 - **Infrastructure**: Containerized with Docker, hosted on Oracle Cloud
