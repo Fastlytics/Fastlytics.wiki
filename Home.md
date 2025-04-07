@@ -80,7 +80,6 @@ The application follows a client-server architecture where:
 
 2. Configure backend environment variables:
    ```bash
-   cd backend-api
    cp .env.example .env
    ```
 
